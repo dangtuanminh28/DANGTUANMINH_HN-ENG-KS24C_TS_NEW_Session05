@@ -1,0 +1,20 @@
+{
+  "name": "dangtuanminh_hn-eng-ks24c_ts_new_session05",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dangtuanminh28/DANGTUANMINH_HN-ENG-KS24C_TS_NEW_Session05.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dangtuanminh28/DANGTUANMINH_HN-ENG-KS24C_TS_NEW_Session05/issues"
+  },
+  "homepage": "https://github.com/dangtuanminh28/DANGTUANMINH_HN-ENG-KS24C_TS_NEW_Session05#readme"
+}
